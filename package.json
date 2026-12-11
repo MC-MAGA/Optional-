@@ -52,7 +52,7 @@
     "fdir": "^6.5.0",
     "gray-matter": "^4.0.3",
     "husky": "9.1.7",
-    "js-yaml": "^4.1.0",
+    "js-yaml": "^5.5.1",
     "lint-staged": "16.2.6",
     "markdownlint-cli2": "0.14.0",
     "markdownlint-rule-search-replace": "1.2.0",
