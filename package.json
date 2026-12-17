@@ -39,26 +39,26 @@
     "test:front-matter-linter": "yarn jest tests"
   },
   "dependencies": {
-    "@apideck/better-ajv-errors": "^0.3.6",
+    "@apideck/better-ajv-errors": "^0.3.7",
     "@caporal/core": "^2.0.7",
-    "@mdn/yari": "2.51.0",
+    "@mdn/yari": "6.0.1",
     "ajv": "^8.13.0",
     "ajv-formats": "^3.0.1",
-    "async": "^3.2.5",
+    "async": "^3.2.6",
     "caporal": "^1.4.0",
     "cli-progress": "^3.12.0",
-    "cross-env": "7.0.3",
+    "cross-env": "10.1.0",
     "env-cmd": "10.1.0",
-    "fdir": "^6.1.1",
+    "fdir": "^6.5.0",
     "gray-matter": "^4.0.3",
-    "husky": "9.0.11",
-    "js-yaml": "^4.1.0",
-    "lint-staged": "15.2.2",
+    "husky": "9.1.7",
+    "js-yaml": "^5.5.1",
+    "lint-staged": "16.2.6",
     "markdownlint-cli2": "0.14.0",
     "markdownlint-rule-search-replace": "1.2.0",
-    "prettier": "3.2.5"
+    "prettier": "3.6.2"
   },
   "devDependencies": {
-    "jest": "^29.7.0"
+    "jest": "^30.5.2"
   }
 }

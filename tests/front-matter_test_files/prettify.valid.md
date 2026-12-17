@@ -9,8 +9,7 @@ status:
   - experimental
   - non-standard
 browser-compat: api.method
-spec-urls: >-
-  https://www.w3c.org/api/method/long/long/too/much/very/long/url/tofit/in/a/line/long
+spec-urls: https://www.w3c.org/api/method/long/long/too/much/very/long/url/tofit/in/a/line/long
 ---
 
 Content
