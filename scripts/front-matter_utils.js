@@ -1,7 +1,7 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 
-import YAML from "js-yaml";
+import * as YAML from "js-yaml";
 import * as prettier from "prettier";
 import AJV from "ajv";
 import grayMatter from "gray-matter";
