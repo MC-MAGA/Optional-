@@ -30,7 +30,7 @@ jobs:
         run: |
           echo "HAS_ARTIFACT=true" >> "$GITHUB_ENV"
 
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         if: ${{ env.HAS_ARTIFACT }}
         with:
           repository: mdn/yari
